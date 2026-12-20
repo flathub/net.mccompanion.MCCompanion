@@ -38,8 +38,8 @@ modules:
   build-commands:
   - flutter create --platforms=linux --project-name mccompanion --no-pub .
   - flutter pub get --offline
-  - flutter build linux --release --no-pub --build-name=5.2.1 --build-number=450
-  - python3 scripts/set_release_entry.py 5.2.1 2026-12-08
+  - flutter build linux --release --no-pub --build-name=5.3.0 --build-number=480
+  - python3 scripts/set_release_entry.py 5.3.0 2026-12-20
   - install -Dm755 "$BUNDLE_PATH/MCCompanion" /app/bin/MCCompanion
   - cp -r "$BUNDLE_PATH/lib" "$BUNDLE_PATH/data" /app/bin/
   - install -Dm644 flatpak/net.mccompanion.MCCompanion.desktop /app/share/applications/net.mccompanion.MCCompanion.desktop
@@ -48,5 +48,5 @@ modules:
   sources:
   - type: git
     url: https://github.com/MCCORG/MCCompanion.git
-    commit: e46663ce67866d4ff1eabb66a08f19d8cc0cf6da
+    commit: b12b4949547fc92b663169edef93e694f791c314
   - pubspec-sources.json
